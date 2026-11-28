@@ -1,6 +1,10 @@
 # cos101-dictionary-project
 
 NAME: Ephraim Agbonika MATRIC NO: BHU/26/04/10/0009 GIT-ID: 352055583
+
 NAME: Onyenanu Tochukwu Melody MATRIC-NO: BHU/26/04/05/0056 GIT-ID: 327002963
+
 NAME: Michael Tochukwu Ezeoka MATRIC-NO: BHU/26/04/09/0024 GIT-ID: 360311433
+
+NAME: Moses Chinonso Charles MATRIC-NO: BHU/26/04/05/0008 GIT-ID: 357500421
 
