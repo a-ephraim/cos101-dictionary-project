@@ -91,6 +91,28 @@ igbo_dictionary = {
     "god": "chukwu"
 }
 
+tiv_dictionary = {
+    "come": "va",
+    "go": "yem",
+    "eat": "ya",
+    "drink": "ma",
+    "sleep": "yav",
+    "water": "mnger",
+    "food": "kwaghyan",
+    "house": "iyou",
+    "man": "nomsoor",
+    "woman": "kwase",
+    "child": "wan",
+    "father": "ter",
+    "mother": "ngo",
+    "friend": "ijende",
+    "money": "inyaregh",
+    "book": "takerada",
+    "sun": "iyange",
+    "moon": "uwer",
+    "love": "dooshima",
+    "god": "aondo"
+}
 
 again = "yes"
 
@@ -122,6 +144,11 @@ while again == "yes":
         else:
             print(igbo_dictionary[word])
 
+    elif language == "tiv":
+        if word not in tiv_dictionary:
+            print("Sorry we dont have this word")
+        else:
+            print(tiv_dictionary[word])
 
     else:
         print("Sorry we dont have this language")
