@@ -68,6 +68,29 @@ yoruba_dictionary = {
     "god": "olorun"
 }
 
+igbo_dictionary = {
+    "come": "bia",
+    "go": "gaa",
+    "eat": "rie",
+    "drink": "nuo",
+    "sleep": "rahu",
+    "water": "mmiri",
+    "food": "nri",
+    "house": "ulo",
+    "man": "nwoke",
+    "woman": "nwaanyi",
+    "child": "nwa",
+    "father": "nna",
+    "mother": "nne",
+    "friend": "enyi",
+    "money": "ego",
+    "book": "akwukwo",
+    "sun": "anyanwu",
+    "moon": "onwa",
+    "love": "ihunanya",
+    "god": "chukwu"
+}
+
 
 again = "yes"
 
@@ -92,6 +115,12 @@ while again == "yes":
             print("Sorry we dont have this word")
         else:
             print(yoruba_dictionary[word])
+
+    elif language == "igbo":
+        if word not in igbo_dictionary:
+            print("Sorry we dont have this word")
+        else:
+            print(igbo_dictionary[word])
 
 
     else:
