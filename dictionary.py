@@ -81,13 +81,13 @@ while again == "yes":
         else:
             print(igala_dictionary[word])
 
-      elif language == "hausa":
+    elif language == "hausa":
         if word not in hausa_dictionary:
             print("Sorry we dont have this word")
         else:
             print(hausa_dictionary[word])
 
-     elif language == "yoruba":
+    elif language == "yoruba":
         if word not in yoruba_dictionary:
             print("Sorry we dont have this word")
         else:
