@@ -1,3 +1,4 @@
+from tkinter import Entry, Label, Tk, StringVar, Button, OptionMenu
 
 igala_dictionary = {
     "come": "wa",
