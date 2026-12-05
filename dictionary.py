@@ -119,37 +119,31 @@ def search_word(word):
     language = selected_language.get().lower()
     word = word.lower()
 
-if language == "igala":
+    if language == "igala":
         if word not in igala_dictionary:
             result.set("Sorry we dont have this word")
         else:
             result.set(igala_dictionary[word])
 
-elif language == "hausa":
+    elif language == "hausa":
         if word not in hausa_dictionary:
             result.set("Sorry we dont have this word")
         else:
             result.set(hausa_dictionary[word])
 
-elif language == "yoruba":
+    elif language == "yoruba":
         if word not in yoruba_dictionary:
             result.set("Sorry we dont have this word")
         else:
             result.set(yoruba_dictionary[word])
 
-elif language == "igbo":
+    elif language == "igbo":
         if word not in igbo_dictionary:
             result.set("Sorry we dont have this word")
         else:
             result.set(igbo_dictionary[word])
 
-elif language == "tiv":
-        if word not in tiv_dictionary:
-            result.set("Sorry we dont have this word")
-        else:
-            result.set(tiv_dictionary[word])
-
-elif language == "tiv":
+    elif language == "tiv":
         if word not in tiv_dictionary:
             result.set("Sorry we dont have this word")
         else:
