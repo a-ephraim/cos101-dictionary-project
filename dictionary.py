@@ -137,8 +137,15 @@ elif language == "yoruba":
         else:
             result.set(yoruba_dictionary[word])
 
+elif language == "igbo":
+        if word not in igbo_dictionary:
+            result.set("Sorry we dont have this word")
+        else:
+            result.set(igbo_dictionary[word])
 
-
-
-    
+elif language == "tiv":
+        if word not in tiv_dictionary:
+            result.set("Sorry we dont have this word")
+        else:
+            result.set(tiv_dictionary[word])
 
