@@ -119,8 +119,14 @@ def search_word(word):
     language = selected_language.get().lower()
     word = word.lower()
 
-    if language == "igala":
+if language == "igala":
         if word not in igala_dictionary:
             result.set("Sorry we dont have this word")
         else:
             result.set(igala_dictionary[word])
+
+elif language == "hausa":
+        if word not in hausa_dictionary:
+            result.set("Sorry we dont have this word")
+        else:
+            result.set(hausa_dictionary[word])
