@@ -149,3 +149,33 @@ elif language == "tiv":
         else:
             result.set(tiv_dictionary[word])
 
+elif language == "tiv":
+        if word not in tiv_dictionary:
+            result.set("Sorry we dont have this word")
+        else:
+            result.set(tiv_dictionary[word])
+
+    else:
+        result.set("Sorry we dont have this language")
+
+
+window = Tk()
+window.title("5 Language Dictionary")
+window.geometry("500x250")
+
+selected_language = StringVar()
+selected_language.set("Igala")
+dropdown = OptionMenu(window, selected_language, "Igala", "Hausa", "Yoruba", "Igbo", "Tiv")
+dropdown.pack()
+
+entry = Entry(window)
+entry.pack()
+
+result = StringVar()
+result_label = Label(window, textvariable=result)
+result_label.pack()
+
+button = Button(window, text="Translate", command=lambda: search_word(entry.get()))
+button.pack()
+
+window.mainloop()
