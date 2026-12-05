@@ -130,3 +130,15 @@ elif language == "hausa":
             result.set("Sorry we dont have this word")
         else:
             result.set(hausa_dictionary[word])
+
+elif language == "yoruba":
+        if word not in yoruba_dictionary:
+            result.set("Sorry we dont have this word")
+        else:
+            result.set(yoruba_dictionary[word])
+
+
+
+
+    
+
