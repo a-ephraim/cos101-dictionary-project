@@ -115,43 +115,12 @@ tiv_dictionary = {
     "god": "aondo"
 }
 
-again = "yes"
-
-while again == "yes":
-    language = input("Enter a language: ").lower()
-    word = input("Enter a word: ").lower()
+def search_word(word):
+    language = selected_language.get().lower()
+    word = word.lower()
 
     if language == "igala":
         if word not in igala_dictionary:
-            print("Sorry we dont have this word")
+            result.set("Sorry we dont have this word")
         else:
-            print(igala_dictionary[word])
-
-    elif language == "hausa":
-        if word not in hausa_dictionary:
-            print("Sorry we dont have this word")
-        else:
-            print(hausa_dictionary[word])
-
-    elif language == "yoruba":
-        if word not in yoruba_dictionary:
-            print("Sorry we dont have this word")
-        else:
-            print(yoruba_dictionary[word])
-
-    elif language == "igbo":
-        if word not in igbo_dictionary:
-            print("Sorry we dont have this word")
-        else:
-            print(igbo_dictionary[word])
-
-    elif language == "tiv":
-        if word not in tiv_dictionary:
-            print("Sorry we dont have this word")
-        else:
-            print(tiv_dictionary[word])
-
-    else:
-        print("Sorry we dont have this language")
-
-    again = input("Would you like to check another word? (yes/no): ").lower()
+            result.set(igala_dictionary[word])
